@@ -7,10 +7,12 @@ import {
 import heroImage from '../assets/hero.jpg'
 import heroHoverImage from '../assets/hero-hover.jpg'
 import resumePdf from '../assets/resume/EDADES-CV.pdf'
+import { projects } from './Projects'
+import { certifications } from './Certifications'
 import './Hero.scss'
 
-const TOTAL_CERTIFICATES = 8
-const TOTAL_PROJECTS = 10
+const TOTAL_CERTIFICATES = certifications.length
+const TOTAL_PROJECTS = projects.length
 
 const SOCIALS = [
   {
@@ -91,8 +93,8 @@ function Hero() {
                 </div>
                 <h1 className="profile-name">Bart Jason Edades</h1>
                 <p className="profile-bio">
-                  Full-stack Web &amp; Mobile developer crafting scalable experiences
-                  with React and Laravel. Curious by nature, always building.
+                  Full-stack Software Engineer and DevOps engineer building and running
+                  business and government systems with Laravel, React, Next.js, and Rust.
                 </p>
                 <div className="profile-meta">
                   <span className="meta-chip">

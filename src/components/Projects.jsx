@@ -11,9 +11,111 @@ import project6 from '../assets/projects/Project6.png'
 import project7 from '../assets/projects/Project7.png'
 import project8 from '../assets/projects/project8.png'
 import project9 from '../assets/projects/project9.png'
-import project10 from '../assets/projects/project10.png'
-import project11 from '../assets/projects/project11.png'
+import project12 from '../assets/projects/project12.png'
+import project13 from '../assets/projects/project13.png'
 
+
+export const projects = [
+  {
+    id: 12,
+    title: 'Integrated Disability Data and Results Monitoring System',
+    description: 'Disability programs monitoring platform for the National Council on Disability Affairs, with GIS mapping and AI-assisted analytics.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'Laravel', 'MySQL', 'Laravel Reverb'],
+    image: project12,
+    featured: true,
+    color: '#1f6feb'
+  },
+  {
+    id: 13,
+    title: 'Enterprise Business Systems Suite',
+    description: 'Five integrated systems for human resources, payroll, loans, marketing and sales, and warehouse, with shared sign-on.',
+    technologies: ['React', 'TypeScript', 'Laravel', 'Rust', 'MySQL', 'GitHub Actions'],
+    image: project13,
+    featured: true,
+    color: '#e8590c'
+  },
+  {
+    id: 1,
+    title: 'Royal Global Food',
+    description: 'Australia Sydney-based food importer, distributor, and wholesaler.',
+    technologies: ['Shopify', 'Liquid'],
+    image: project5,
+    featured: true,
+    color: '#ff0b44ff'
+  },
+  {
+    id: 8,
+    title: 'Clark Development Center Human Resource Information System',
+    description: 'Human Resource Information System for Clark Development Center.',
+    technologies: ['Laravel', 'Livewire', 'Alpine.js', 'MySQL'],
+    image: project9,
+    featured: true,
+    color: '#8e44ad'
+  },
+  {
+    id: 9,
+    title: 'Clark Development Center Job Seeker Portal',
+    description: 'Job portal and recruitment application for Clark Development Center.',
+    technologies: ['Laravel', 'Vue', 'MySQL'],
+    image: project8,
+    featured: true,
+    color: '#2980b9'
+  },
+  {
+    id: 3,
+    title: 'PlayBright',
+    description: 'Interactive learning platform for special learners.',
+    technologies: ['React', 'SCSS', 'Express', 'Firebase'],
+    image: project3,
+    featured: true,
+    color: '#9B59B6'
+  },
+  {
+    id: 5,
+    title: 'Gzing App',
+    description: 'Smart navigation app with real-time traffic, SOS, and route planning.',
+    technologies: ['Kotlin', 'Laravel', 'Blade', 'Mapbox'],
+    image: project1,
+    featured: false,
+    color: '#F5F5DC'
+  },
+  {
+    id: 2,
+    title: 'TechnoMatch',
+    description: 'Gamified programming quiz and coding challenge platform.',
+    technologies: ['React', 'Monaco', 'Judge0', 'Socket.io'],
+    image: project2,
+    featured: false,
+    color: '#d22b2bff'
+  },
+  {
+    id: 7,
+    title: 'Eye in the Sky',
+    description: 'Web-based security and surveillance management system.',
+    technologies: ['PHP', 'MySQL', 'JavaScript', 'HTML',],
+    image: project7,
+    featured: false,
+    color: '#f65200ff'
+  },
+  {
+    id: 6,
+    title: 'Gracious Smile Dental Clinic',
+    description: 'Clinic management system for dental services.',
+    technologies: ['Laravel', 'MySQL', 'Blade', 'PWA'],
+    image: project6,
+    featured: false,
+    color: '#0a89e3ff'
+  },
+  {
+    id: 4,
+    title: 'BakedbyC',
+    description: 'Online ordering and tracking system for a bakery.',
+    technologies: ['PHP', 'MySQL', 'JavaScript', 'HTML'],
+    image: project4,
+    featured: false,
+    color: '#d99560ff'
+  },
+]
 
 function Projects() {
   const [projectsCount, setProjectsCount] = useState(0)
@@ -24,107 +126,6 @@ function Projects() {
   const [selectedProject, setSelectedProject] = useState(null)
   const scrollContainerRef = useRef(null)
 
-  const projects = [
-    {
-      id: 1,
-      title: 'Royal Global Food',
-      description: 'Australia Sydney-based food importer, distributor, and wholesaler.',
-      technologies: ['Shopify', 'Liquid'],
-      image: project5,
-      featured: true,
-      color: '#ff0b44ff'
-    },
-    {
-      id: 8,
-      title: 'CDC – HRIS',
-      description: 'Human Resource Information System for Clark Development Center.',
-      technologies: ['Laravel', 'Blade', 'MySQL'],
-      image: project9,
-      featured: true,
-      color: '#8e44ad'
-    },
-    {
-      id: 9,
-      title: 'CDC-JOBSSEEKER',
-      description: 'Job portal and recruitment application for Clark Development Corporation.',
-      technologies: ['Laravel', 'Vue', 'MySQL'],
-      image: project8,
-      featured: true,
-      color: '#2980b9'
-    },
-    {
-      id: 10,
-      title: 'NYC – PYDI',
-      description: 'PYDI Management System for National Youth Commission Youth Development Indicator.',
-      technologies: ['Laravel', 'Blade', 'MySQL'],
-      image: project10,
-      featured: true,
-      color: '#c0392b'
-    },
-    {
-      id: 11,
-      title: 'NDC Mockup',
-      description: 'Landing page platform for National Development Corporation.',
-      technologies: ['Wordpress', 'GWT', 'Mapbox'],
-      image: project11, // placeholder
-      featured: true,
-      color: '#27ae60'
-    },
-    {
-      id: 3,
-      title: 'PlayBright',
-      description: 'Interactive learning platform for special learners.',
-      technologies: ['React', 'SCSS', 'Express', 'Firebase'],
-      image: project3,
-      featured: true,
-      color: '#9B59B6'
-    },
-    {
-      id: 5,
-      title: 'Gzing App',
-      description: 'Smart navigation app with real-time traffic, SOS, and route planning.',
-      technologies: ['Kotlin', 'Laravel', 'Blade', 'Mapbox'],
-      image: project1,
-      featured: false,
-      color: '#F5F5DC'
-    },
-    {
-      id: 2,
-      title: 'TechnoMatch',
-      description: 'Gamified programming quiz and coding challenge platform.',
-      technologies: ['React', 'Monaco', 'Judge0', 'Socket.io'],
-      image: project2,
-      featured: false,
-      color: '#d22b2bff'
-    },
-    {
-      id: 7,
-      title: 'Eye in the Sky',
-      description: 'Web-based security and surveillance management system.',
-      technologies: ['PHP', 'MySQL', 'JavaScript', 'HTML',],
-      image: project7,
-      featured: false,
-      color: '#f65200ff'
-    },
-    {
-      id: 6,
-      title: 'Gracious Smile Dental Clinic',
-      description: 'Clinic management system for dental services.',
-      technologies: ['Laravel', 'MySQL', 'Blade', 'PWA'],
-      image: project6,
-      featured: false,
-      color: '#0a89e3ff'
-    },
-    {
-      id: 4,
-      title: 'BakedbyC',
-      description: 'Online ordering and tracking system for a bakery.',
-      technologies: ['PHP', 'MySQL', 'JavaScript', 'HTML'],
-      image: project4,
-      featured: false,
-      color: '#d99560ff'
-    },
-  ]
 
 
   useEffect(() => {
