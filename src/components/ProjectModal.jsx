@@ -33,10 +33,10 @@ const PROJECT_META = {
     5: { demoType: 'mockup', mockupNote: 'Smart navigation & SOS app — APK available on request', github: 'https://github.com/koise', live: null },
     6: { demoType: 'mockup', mockupNote: 'Dental clinic management — private client project', github: null, live: null },
     7: { demoType: 'mockup', mockupNote: 'Security & surveillance system — demo on request', github: 'https://github.com/koise', live: null },
-    8: { demoType: 'mockup', mockupNote: 'HRIS for Clark Development Center — internal system', github: null, live: null },
-    9: { demoType: 'mockup', mockupNote: 'Job portal for CDC — deployed internally', github: null, live: null },
-    10: { demoType: 'mockup', mockupNote: 'PYDI Management System for NYC — government internal', github: null, live: null },
-    11: { demoType: 'mockup', mockupNote: 'NDC landing page mockup — Wordpress + Mapbox', github: null, live: null },
+    8: { demoType: 'mockup', mockupNote: 'Human Resource Information System for Clark Development Center — internal system', github: null, live: null },
+    9: { demoType: 'mockup', mockupNote: 'Job portal for Clark Development Center — deployed internally', github: null, live: null },
+    12: { demoType: 'mockup', mockupNote: 'Government system for the National Council on Disability Affairs — internal', github: null, live: null },
+    13: { demoType: 'mockup', mockupNote: 'Internal business systems — private company project', github: null, live: null },
 }
 
 export default function ProjectModal({ project, onClose }) {

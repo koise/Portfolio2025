@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './Skills.scss'
-import { CodeIcon, SettingsIcon, DatabaseIcon, ToolIcon, getTechIcon } from './Icons'
+import { CodeIcon, SettingsIcon, DatabaseIcon, ToolIcon, ServerIcon, getTechIcon } from './Icons'
 
 function Skills() {
   const [hoveredSkill, setHoveredSkill] = useState(null)
@@ -9,22 +9,27 @@ function Skills() {
     {
       title: 'Languages',
       icon: CodeIcon,
-      skills: ['C', 'C++', 'C#', 'Asp.Net', 'PHP', 'JS', 'HTML', 'CSS', 'Python', 'Kotlin', 'Dart', 'Java',]
+      skills: ['PHP', 'JS', 'TypeScript', 'Rust', 'Python', 'HTML', 'CSS', 'C', 'C++', 'C#', 'Asp.Net', 'Java', 'Kotlin', 'Dart']
     },
     {
       title: 'Frameworks',
       icon: SettingsIcon,
-      skills: ['Laravel', 'React native', 'Liquid (Shopify)', 'Flutter', 'Wordpress']
+      skills: ['Laravel', 'React', 'Next.js', 'Vue.js', 'Tailwind CSS', 'Livewire', 'Alpine.js', 'Node', 'React native', 'Flutter', 'Liquid (Shopify)', 'Wordpress']
+    },
+    {
+      title: 'Servers & DevOps',
+      icon: ServerIcon,
+      skills: ['Ubuntu Linux', 'Nginx', 'Docker', 'GitHub Actions', 'Microsoft Azure', 'Fortinet Firewall', 'Cloudflare']
     },
     {
       title: 'Database',
       icon: DatabaseIcon,
-      skills: ['Mysql', 'Postgres', 'Firebase', 'SQLite']
+      skills: ['Mysql', 'Postgres', 'SQLite', 'Firebase', 'Supabase']
     },
     {
       title: 'Tools',
       icon: ToolIcon,
-      skills: ['Node', 'Github', 'VsCode', 'Visual Studio 2019', 'Mapbox', 'Discord', 'Postman', 'Git', 'Ms Teams', 'Pycharm', 'Android Studio', 'Oracle Virtual Box', 'Composer']
+      skills: ['Git', 'Github', 'VsCode', 'Visual Studio 2019', 'Postman', 'Composer', 'Mapbox', 'Android Studio', 'Oracle Virtual Box', 'Pycharm', 'Ms Teams', 'Discord']
     }
   ]
 

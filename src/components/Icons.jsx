@@ -29,7 +29,8 @@ import {
   HiDevicePhoneMobile,
   HiSquares2X2,
   HiTableCells,
-  HiViewColumns
+  HiViewColumns,
+  HiServerStack
 } from 'react-icons/hi2'
 
 import { 
@@ -74,8 +75,23 @@ import {
   SiDart,
   SiFlutter,
   SiSqlite,
-  SiWordpress
+  SiWordpress,
+  SiNextdotjs,
+  SiRust,
+  SiVuedotjs,
+  SiTailwindcss,
+  SiLivewire,
+  SiAlpinedotjs,
+  SiDocker,
+  SiNginx,
+  SiUbuntu,
+  SiGithubactions,
+  SiCloudflare,
+  SiFortinet,
+  SiSupabase
 } from 'react-icons/si'
+
+import { VscAzure } from 'react-icons/vsc'
 
 // ---------------------
 // General Icons
@@ -98,6 +114,7 @@ export const CodeIcon = HiCodeBracket
 export const DatabaseIcon = HiCircleStack
 export const ToolIcon = HiWrenchScrewdriver
 export const SettingsIcon = HiCog6Tooth
+export const ServerIcon = HiServerStack
 export const UserIcon = HiUser
 export const EyeIcon = HiEye
 export const HeartIcon = HiHeart
@@ -140,6 +157,8 @@ export const getTechIcon = (tech) => {
     'Kotlin': SiKotlin,
     'Dart': SiDart,
     'Java': FaJava,
+    'TypeScript': SiTypescript,
+    'Rust': SiRust,
 
     // Frameworks
     'Node': SiNodedotjs,
@@ -149,12 +168,28 @@ export const getTechIcon = (tech) => {
     'Liquid (Shopify)': SiShopify,
     'Flutter': SiFlutter,
     'Wordpress': SiWordpress,
+    'React': SiReact,
+    'Next.js': SiNextdotjs,
+    'Vue.js': SiVuedotjs,
+    'Tailwind CSS': SiTailwindcss,
+    'Livewire': SiLivewire,
+    'Alpine.js': SiAlpinedotjs,
+
+    // Servers & DevOps
+    'Ubuntu Linux': SiUbuntu,
+    'Nginx': SiNginx,
+    'Docker': SiDocker,
+    'GitHub Actions': SiGithubactions,
+    'Microsoft Azure': VscAzure,
+    'Fortinet Firewall': SiFortinet,
+    'Cloudflare': SiCloudflare,
 
     // Databases
     'Mysql': SiMysql,
     'Postgres': SiPostgresql,
     'Firebase': SiFirebase,
     'SQLite': SiSqlite,
+    'Supabase': SiSupabase,
 
     // Tools
     'Github': SiGithub,

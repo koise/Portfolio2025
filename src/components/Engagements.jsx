@@ -4,25 +4,18 @@ import { BriefcaseIcon, CalendarIcon, MicrophoneIcon, MonitorIcon } from './Icon
 function Engagements() {
   const engagements = [
     {
-      title: 'Transcend Enterprise Solutions',
+      title: 'Software Engineer — MGM Blendwell Corporation',
       date: 'Current',
       type: 'work',
       icon: MonitorIcon,
-      description: 'Junior System Developer'
+      description: 'Administer the production servers on Microsoft Azure behind a Fortinet firewall, run the CI/CD pipeline, oversee the server architecture, and develop across five completed internal business systems.'
     },
     {
-      title: 'Transcend Enterprise Solutions Intern',
-      date: '2026',
+      title: 'Contractual Software Developer',
+      date: 'Dec 2025 – Present',
       type: 'work',
       icon: BriefcaseIcon,
-      description: 'Internship role focusing on WordPress and Full Stack Web Developer, and Software Engineering Intern.'
-    },
-    {
-      title: 'Shopify Admin Assistant & Web Builder',
-      date: '2024',
-      type: 'work',
-      icon: MonitorIcon,
-      description: 'Building intuitive e-commerce interfaces'
+      description: 'Built a Rust payroll system for Gintong Ari-Arian Realty & Development, and government web systems for the National Council on Disability Affairs and Clark Development Center.'
     },
     {
       title: 'Code the Laravel Way: Guest Speaker',
@@ -30,6 +23,13 @@ function Engagements() {
       type: 'event',
       icon: MicrophoneIcon,
       description: 'Sharing Laravel best practices'
+    },
+    {
+      title: 'Shopify Admin Assistant — Royal Global Food',
+      date: 'Sep – Dec 2025',
+      type: 'work',
+      icon: MonitorIcon,
+      description: 'Improved the storefront UI/UX and automated order processing and AU Post logistics.'
     },
     {
       title: 'Freelance Development',

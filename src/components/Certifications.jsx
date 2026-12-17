@@ -20,9 +20,7 @@ import cert4 from '../assets/certificates/cert4.png'
 import cert5 from '../assets/certificates/cert5.png'
 import cert6 from '../assets/certificates/cert6.jpg'
 import cert7 from '../assets/certificates/cert7.png'
-import cert8 from '../assets/certificates/cert8.png'
 
-// ✅ FINAL: 8 ITEMS TOTAL (with proper structure)
 export const certifications = [
   {
     id: 1,
@@ -32,16 +30,6 @@ export const certifications = [
     linkText: 'View Certificate',
     featured: true,
     tags: ['Networking', 'Cisco', 'Infrastructure'],
-    type: 'cert'
-  },
-  {
-    id: 2,
-    title: 'WordPress Website Development Training',
-    image: cert8,
-    link: cert8,
-    linkText: 'View Certificate',
-    featured: true,
-    tags: ['Web Dev', 'WordPress'],
     type: 'cert'
   },
   {
