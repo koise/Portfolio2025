@@ -143,6 +143,7 @@ export default function ProjectModal({ project, onClose }) {
                         </div>
                         <h2 className="pm-title">{project.title}</h2>
                         <p className="pm-desc">{project.description}</p>
+                        {project.video && <p className="pm-desc">Demo recorded with made-up sample data.</p>}
                     </div>
 
                     <div className="pm-actions">

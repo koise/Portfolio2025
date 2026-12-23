@@ -10,7 +10,7 @@ import resumePdf from '../assets/resume/EDADES-CV.pdf'
 import './Hero.scss'
 
 const TOTAL_CERTIFICATES = 8
-const TOTAL_PROJECTS = 10
+const TOTAL_PROJECTS = 17
 
 const SOCIALS = [
   {

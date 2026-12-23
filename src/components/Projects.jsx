@@ -13,6 +13,12 @@ import project8 from '../assets/projects/project8.png'
 import project9 from '../assets/projects/project9.png'
 import project10 from '../assets/projects/project10.png'
 import project11 from '../assets/projects/project11.png'
+import hrSystem from '../assets/projects/hr-system.jpg'
+import loanSystem from '../assets/projects/loan-system.jpg'
+import payrollSystem from '../assets/projects/payroll-system.jpg'
+import inventorySystem from '../assets/projects/inventory-system.jpg'
+import disabilityData from '../assets/projects/disability-data.jpg'
+import siteCms from '../assets/projects/cms.jpg'
 
 
 function Projects() {
@@ -35,11 +41,72 @@ function Projects() {
       color: '#ff0b44ff'
     },
     {
+      id: 12,
+      title: 'Enterprise HR System',
+      description: 'Employee records, attendance, leave, overtime, and workforce analytics for a multi-site company.',
+      technologies: ['Laravel', 'React', 'MySQL'],
+      image: hrSystem,
+      video: '/demos/hr-system.mp4',
+      featured: true,
+      color: '#2563eb'
+    },
+    {
+      id: 13,
+      title: 'Payroll System',
+      description: 'Desktop payroll with cutoff runs, 13th month pay, bonuses, and government contributions.',
+      technologies: ['Rust', 'egui', 'Axum', 'MySQL'],
+      image: payrollSystem,
+      video: '/demos/payroll-system.mp4',
+      featured: true,
+      color: '#0f766e'
+    },
+    {
+      id: 14,
+      title: 'Loan Management System',
+      description: 'Employee loans, cash advances, approvals, and aging reports.',
+      technologies: ['Laravel', 'React', 'MySQL'],
+      image: loanSystem,
+      video: '/demos/loan-system.mp4',
+      featured: true,
+      color: '#7c3aed'
+    },
+    {
+      id: 15,
+      title: 'Inventory System',
+      description: 'Item stock, warehouses, and stock movement tracking.',
+      technologies: ['Laravel', 'React', 'MySQL'],
+      image: inventorySystem,
+      video: '/demos/inventory-system.mp4',
+      featured: true,
+      color: '#ea580c'
+    },
+    {
+      id: 16,
+      title: 'Disability Data & Results Monitoring',
+      description: 'Agency plans, building accessibility assessments, and citizen concerns in one platform.',
+      technologies: ['Laravel', 'Next.js', 'TypeScript', 'MySQL'],
+      image: disabilityData,
+      video: '/demos/disability-data.mp4',
+      featured: true,
+      color: '#1e40af'
+    },
+    {
+      id: 17,
+      title: 'Government Website CMS',
+      description: 'Content, page, and approval workflow management for public websites.',
+      technologies: ['Laravel', 'Vue', 'TypeScript'],
+      image: siteCms,
+      video: '/demos/cms.mp4',
+      featured: true,
+      color: '#0284c7'
+    },
+    {
       id: 8,
       title: 'CDC – HRIS',
       description: 'Human Resource Information System for Clark Development Center.',
       technologies: ['Laravel', 'Blade', 'MySQL'],
       image: project9,
+      video: '/demos/gov-hris.mp4',
       featured: true,
       color: '#8e44ad'
     },
@@ -49,6 +116,7 @@ function Projects() {
       description: 'Job portal and recruitment application for Clark Development Corporation.',
       technologies: ['Laravel', 'Vue', 'MySQL'],
       image: project8,
+      video: '/demos/jobs-portal.mp4',
       featured: true,
       color: '#2980b9'
     },
@@ -58,6 +126,7 @@ function Projects() {
       description: 'PYDI Management System for National Youth Commission Youth Development Indicator.',
       technologies: ['Laravel', 'Blade', 'MySQL'],
       image: project10,
+      video: '/demos/youth-data.mp4',
       featured: true,
       color: '#c0392b'
     },
@@ -86,6 +155,7 @@ function Projects() {
       description: 'Smart navigation app with real-time traffic, SOS, and route planning.',
       technologies: ['Kotlin', 'Laravel', 'Blade', 'Mapbox'],
       image: project1,
+      video: '/demos/gzing.mp4',
       featured: false,
       color: '#F5F5DC'
     },
