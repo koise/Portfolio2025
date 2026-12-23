@@ -1,0 +1,148 @@
+const images = import.meta.glob('../assets/work/*.webp', { eager: true, import: 'default' })
+const image = (name) => images[`../assets/work/${name}.webp`]
+
+// To add a project: put a 1200px-wide .webp in src/assets/work and add an entry here.
+// `video` is optional and points at a file in public/demos.
+export const CATEGORIES = ['Business', 'Government', 'Apps']
+
+export const projects = [
+  {
+    slug: 'payroll-system',
+    title: 'Payroll System',
+    category: 'Business',
+    description: 'Desktop payroll with cutoff runs, 13th month pay, bonuses, and government contributions.',
+    tech: ['Rust', 'egui', 'Axum', 'MySQL'],
+    video: '/demos/payroll-system.mp4',
+  },
+  {
+    slug: 'hr-system',
+    title: 'Enterprise HR System',
+    category: 'Business',
+    description: 'Employee records, attendance, leave, overtime, and workforce analytics for a multi-site company.',
+    tech: ['Laravel', 'React', 'MySQL'],
+    video: '/demos/hr-system.mp4',
+  },
+  {
+    slug: 'disability-data',
+    title: 'Integrated Disability Data and Results Monitoring System',
+    shortTitle: 'Disability Data and Results Monitoring',
+    category: 'Government',
+    description: 'Disability programs monitoring platform for the National Council on Disability Affairs, with GIS mapping and AI-assisted analytics.',
+    tech: ['Next.js', 'React', 'TypeScript', 'Laravel', 'MySQL'],
+    video: '/demos/disability-data.mp4',
+  },
+  {
+    slug: 'loan-system',
+    title: 'Loan Management System',
+    category: 'Business',
+    description: 'Employee loans, cash advances, approvals, and aging reports.',
+    tech: ['Laravel', 'React', 'MySQL'],
+    video: '/demos/loan-system.mp4',
+  },
+  {
+    slug: 'inventory-system',
+    title: 'Inventory System',
+    category: 'Business',
+    description: 'Item stock, warehouses, and stock movement tracking.',
+    tech: ['Laravel', 'React', 'TypeScript', 'MySQL'],
+    video: '/demos/inventory-system.mp4',
+  },
+  {
+    slug: 'cms',
+    title: 'Government Website CMS',
+    category: 'Government',
+    description: 'Content, page, and approval workflow management for public websites.',
+    tech: ['Laravel', 'Vue', 'TypeScript'],
+    video: '/demos/cms.mp4',
+  },
+  {
+    slug: 'cdc-hris',
+    title: 'Clark Development Center HRIS',
+    category: 'Government',
+    description: 'Human Resource Information System for employee records, attendance, and recruitment.',
+    tech: ['Laravel', 'Livewire', 'Alpine.js', 'MySQL'],
+    video: '/demos/gov-hris.mp4',
+  },
+  {
+    slug: 'cdc-jobs',
+    title: 'Clark Development Center Job Seeker Portal',
+    category: 'Government',
+    description: 'Job portal and recruitment application for job seekers and employers.',
+    tech: ['Laravel', 'Vue', 'MySQL'],
+    video: '/demos/jobs-portal.mp4',
+  },
+  {
+    slug: 'nyc-pydi',
+    title: 'NYC – PYDI',
+    category: 'Government',
+    description: 'Youth Development Indicator management system for the National Youth Commission.',
+    tech: ['Laravel', 'Livewire', 'MySQL'],
+    video: '/demos/youth-data.mp4',
+  },
+  {
+    slug: 'playbright',
+    title: 'PlayBright',
+    category: 'Apps',
+    description: 'Interactive learning platform for special learners.',
+    tech: ['React', 'SCSS', 'Express', 'Firebase'],
+    video: '/demos/playbright.mp4',
+    code: 'https://github.com/koise',
+  },
+  {
+    slug: 'gzing',
+    title: 'Gzing App',
+    category: 'Apps',
+    description: 'Smart navigation app with real-time traffic, SOS, and route planning. The demo shows its admin panel.',
+    tech: ['Kotlin', 'Laravel', 'Mapbox'],
+    video: '/demos/gzing.mp4',
+    code: 'https://github.com/koise',
+  },
+  {
+    slug: 'royal-global-food',
+    title: 'Royal Global Food',
+    category: 'Business',
+    description: 'Online store for a Sydney-based food importer, distributor, and wholesaler.',
+    tech: ['Shopify', 'Liquid'],
+    live: 'https://royalglobalfood.com.au',
+  },
+  {
+    slug: 'technomatch',
+    title: 'TechnoMatch',
+    category: 'Apps',
+    description: 'Gamified programming quiz and coding challenge platform.',
+    tech: ['React', 'Monaco', 'Judge0', 'Socket.io'],
+    code: 'https://github.com/koise',
+  },
+  {
+    slug: 'ndc',
+    title: 'NDC Mockup',
+    category: 'Government',
+    description: 'Landing page platform for the National Development Company.',
+    tech: ['WordPress', 'GWT', 'Mapbox'],
+  },
+  {
+    slug: 'gracious-smile',
+    title: 'Gracious Smile Dental Clinic',
+    category: 'Business',
+    description: 'Clinic management system for dental services.',
+    tech: ['Laravel', 'MySQL', 'PWA'],
+  },
+  {
+    slug: 'bakedbyc',
+    title: 'BakedbyC',
+    category: 'Business',
+    description: 'Online ordering and tracking system for a bakery.',
+    tech: ['PHP', 'MySQL', 'JavaScript'],
+    code: 'https://github.com/koise',
+  },
+  {
+    slug: 'eye-in-the-sky',
+    title: 'Eye in the Sky',
+    category: 'Apps',
+    description: 'Web-based security and surveillance management system.',
+    tech: ['PHP', 'MySQL', 'JavaScript'],
+    code: 'https://github.com/koise',
+  },
+].map((p) => ({ ...p, image: image(p.slug) }))
+
+export const FEATURED = ['payroll-system', 'hr-system', 'disability-data'].map((s) => projects.find((p) => p.slug === s))
