@@ -3,19 +3,38 @@ const image = (name) => images[`../assets/work/${name}.webp`]
 
 // To add a project: put a 1200px-wide .webp in src/assets/work and add an entry here.
 // `video` is optional and points at a file in public/demos.
+// `flow`, `reads`, `size` and `notes` are optional too; counts were taken from each repository.
 export const CATEGORIES = ['Business', 'Government', 'Apps']
 
 export const projects = [
   {
     slug: 'payroll-system',
+    short: 'Payroll',
+    flow: [['Windows app', 'egui'], ['API server', 'Rust, Axum'], ['MySQL', 'sqlx']],
+    reads: 'HR attendance and sales records, through read-only connections',
+    size: { tables: 39, routes: 146, tests: 283 },
+    notes: [
+      'Payroll rules sit in their own crate with no I/O. Money is exact decimal, never floating point.',
+      'A parity tool recomputes every stored payslip and compares it with the old PHP system, to the centavo.',
+      'Writes the bank upload file, payslip PDFs, and the payroll register itself.',
+    ],
     title: 'Payroll System',
     category: 'Business',
     description: 'Desktop payroll with cutoff runs, 13th month pay, bonuses, and government contributions.',
-    tech: ['Rust', 'egui', 'Axum', 'MySQL'],
+    tech: ['Rust', 'Axum', 'egui', 'MySQL'],
     video: '/demos/payroll-system.mp4',
   },
   {
     slug: 'hr-system',
+    short: 'HR',
+    flow: [['Web app', 'React'], ['JSON API', 'Laravel, Sanctum'], ['MySQL', '76 tables']],
+    reads: 'Biometric time clocks',
+    size: { tables: 76, routes: 386, tests: 2560 },
+    notes: [
+      'A rewrite of a Livewire monolith into a JSON API and a separate React app.',
+      'Pulls scans from biometric devices and pairs them by shift, so an overnight shift stays one day.',
+      'A scheduled command flags missing time-outs and unfiled absences, then alerts HR.',
+    ],
     title: 'Enterprise HR System',
     category: 'Business',
     description: 'Employee records, attendance, leave, overtime, and workforce analytics for a multi-site company.',
@@ -24,6 +43,15 @@ export const projects = [
   },
   {
     slug: 'disability-data',
+    short: 'Disability data',
+    flow: [['Web app', 'Next.js'], ['API', 'Laravel, queue worker'], ['MySQL', '49 tables']],
+    reads: 'WebSocket server for live alerts, object storage, AI provider',
+    size: { tables: 49, routes: 269, tests: 972 },
+    notes: [
+      'Auditors enter a measurement and the system decides accessibility compliance from the minimum and maximum.',
+      'The AI assistant answers through more than 20 defined tools instead of open database access.',
+      'A redactor strips credentials and personal contact data before anything reaches the AI provider.',
+    ],
     title: 'Integrated Disability Data and Results Monitoring System',
     shortTitle: 'Disability Data and Results Monitoring',
     category: 'Government',
@@ -33,6 +61,14 @@ export const projects = [
   },
   {
     slug: 'loan-system',
+    short: 'Loans',
+    flow: [['Web app', 'React'], ['JSON API', 'Laravel, Sanctum'], ['MySQL', '46 tables']],
+    reads: 'HR system, for employees and roles',
+    size: { tables: 46, routes: 149, tests: 711 },
+    notes: [
+      'A scheduled command posts the deductions due on loans and cash advances.',
+      'Imports finance workbooks as a dry run first, and writes only when told to apply.',
+    ],
     title: 'Loan Management System',
     category: 'Business',
     description: 'Employee loans, cash advances, approvals, and aging reports.',
@@ -41,6 +77,14 @@ export const projects = [
   },
   {
     slug: 'inventory-system',
+    short: 'Inventory',
+    flow: [['Web app', 'React, TypeScript'], ['JSON API', 'Laravel, Sanctum'], ['MySQL', '41 tables']],
+    size: { tables: 41, routes: 73, tests: 225 },
+    notes: [
+      'Stock movements are written once and never edited. A mistake is corrected with another movement.',
+      'A quantity can only change through a movement, so the audit trail always adds up.',
+      'Imports records from the older DBF-based system.',
+    ],
     title: 'Inventory System',
     category: 'Business',
     description: 'Item stock, warehouses, and stock movement tracking.',
@@ -49,6 +93,14 @@ export const projects = [
   },
   {
     slug: 'cms',
+    short: 'CMS',
+    flow: [['Admin and editor', 'Vue, TypeScript'], ['API', 'Laravel, queue'], ['Publisher', 'Node CLI'], ['Static site', 'HTML']],
+    size: { tables: 39, routes: 103, tests: 640 },
+    notes: [
+      'One page schema is the single source of truth for the editor, the API, and the renderer.',
+      'The rendering engine is framework-free TypeScript: it validates, migrates, compiles CSS, and writes HTML.',
+      'Publishing runs as a queued job that outputs a static release.',
+    ],
     title: 'Government Website CMS',
     category: 'Government',
     description: 'Content, page, and approval workflow management for public websites.',
@@ -57,6 +109,13 @@ export const projects = [
   },
   {
     slug: 'cdc-hris',
+    short: 'CDC HRIS',
+    flow: [['Browser', 'Alpine.js'], ['Web app', 'Laravel, Livewire'], ['MySQL', '137 tables']],
+    size: { tables: 137 },
+    notes: [
+      'Covers daily time records, leave credits and monetization, official business, and tax form 2316.',
+      'Changes to records are audit logged. Staff IDs are virtual, with QR codes.',
+    ],
     title: 'Clark Development Center HRIS',
     category: 'Government',
     description: 'Human Resource Information System for employee records, attendance, and recruitment.',
@@ -65,6 +124,13 @@ export const projects = [
   },
   {
     slug: 'cdc-jobs',
+    short: 'CDC Jobs',
+    flow: [['Web app', 'Vue'], ['JSON API', 'Laravel, queue'], ['MySQL', '37 tables']],
+    size: { tables: 37, routes: 48 },
+    notes: [
+      'Queued jobs send application updates and posting deadline notices.',
+      'Employer lists are imported from spreadsheets, and reports export back out.',
+    ],
     title: 'Clark Development Center Job Seeker Portal',
     category: 'Government',
     description: 'Job portal and recruitment application for job seekers and employers.',
@@ -73,6 +139,13 @@ export const projects = [
   },
   {
     slug: 'nyc-pydi',
+    short: 'NYC PYDI',
+    flow: [['Browser', 'Alpine.js'], ['Web app', 'Laravel, Livewire'], ['MySQL', '24 tables']],
+    size: { tables: 24 },
+    notes: [
+      'Indicator data goes out as an Excel template, gets filled in, and is imported back into the dataset.',
+      'Bulk email runs through the queue.',
+    ],
     title: 'NYC – PYDI',
     category: 'Government',
     description: 'Youth Development Indicator management system for the National Youth Commission.',
@@ -81,15 +154,24 @@ export const projects = [
   },
   {
     slug: 'playbright',
+    short: 'PlayBright',
+    flow: [['Web app', 'React'], ['JSON API', 'Laravel, Sanctum'], ['MySQL', '23 tables']],
+    reads: 'Firebase',
+    size: { tables: 23, routes: 148 },
+    notes: [
+      'Activity types include matching pairs, sequencing, tracing, word building, and emotion recognition.',
+      'Questions pass an approval step, with a log, before students see them.',
+    ],
     title: 'PlayBright',
     category: 'Apps',
     description: 'Interactive learning platform for special learners.',
-    tech: ['React', 'SCSS', 'Express', 'Firebase'],
+    tech: ['React', 'Laravel', 'MySQL', 'Firebase'],
     video: '/demos/playbright.mp4',
     code: 'https://github.com/koise',
   },
   {
     slug: 'gzing',
+    short: 'Gzing',
     title: 'Gzing App',
     category: 'Apps',
     description: 'Smart navigation app with real-time traffic, SOS, and route planning. The demo shows its admin panel.',
@@ -99,6 +181,7 @@ export const projects = [
   },
   {
     slug: 'royal-global-food',
+    short: 'Royal Global',
     title: 'Royal Global Food',
     category: 'Business',
     description: 'Online store for a Sydney-based food importer, distributor, and wholesaler.',
@@ -107,6 +190,7 @@ export const projects = [
   },
   {
     slug: 'technomatch',
+    short: 'TechnoMatch',
     title: 'TechnoMatch',
     category: 'Apps',
     description: 'Gamified programming quiz and coding challenge platform.',
@@ -115,6 +199,7 @@ export const projects = [
   },
   {
     slug: 'ndc',
+    short: 'NDC',
     title: 'NDC Mockup',
     category: 'Government',
     description: 'Landing page platform for the National Development Company.',
@@ -122,6 +207,7 @@ export const projects = [
   },
   {
     slug: 'gracious-smile',
+    short: 'Gracious Smile',
     title: 'Gracious Smile Dental Clinic',
     category: 'Business',
     description: 'Clinic management system for dental services.',
@@ -129,6 +215,7 @@ export const projects = [
   },
   {
     slug: 'bakedbyc',
+    short: 'BakedbyC',
     title: 'BakedbyC',
     category: 'Business',
     description: 'Online ordering and tracking system for a bakery.',
@@ -137,6 +224,7 @@ export const projects = [
   },
   {
     slug: 'eye-in-the-sky',
+    short: 'Eye in the Sky',
     title: 'Eye in the Sky',
     category: 'Apps',
     description: 'Web-based security and surveillance management system.',
@@ -145,4 +233,3 @@ export const projects = [
   },
 ].map((p) => ({ ...p, image: image(p.slug) }))
 
-export const FEATURED = ['payroll-system', 'hr-system', 'disability-data'].map((s) => projects.find((p) => p.slug === s))

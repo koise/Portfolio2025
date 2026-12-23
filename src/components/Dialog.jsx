@@ -1,5 +1,4 @@
-import { useEffect, useLayoutEffect, useRef } from 'react'
-import { CloseIcon } from './Icons'
+import { useLayoutEffect, useRef } from 'react'
 
 // Native <dialog>: the browser handles focus trapping, Escape, and returning focus.
 export default function Dialog({ title, onClose, children }) {
@@ -16,9 +15,6 @@ export default function Dialog({ title, onClose, children }) {
     }
   }, [])
 
-  // Changing project keeps the dialog mounted, so start again from the top.
-  useEffect(() => { ref.current.scrollTop = 0 }, [title])
-
   return (
     <dialog
       ref={ref}
@@ -30,7 +26,7 @@ export default function Dialog({ title, onClose, children }) {
       <div className="dialog__sheet">
         <div className="dialog__head">
           <h2 id="dialog-title">{title}</h2>
-          <button type="button" className="dialog__close" onClick={onClose} aria-label="Close"><CloseIcon /></button>
+          <button type="button" className="dialog__close" onClick={onClose} >Close</button>
         </div>
         {children}
       </div>
