@@ -1,36 +1,27 @@
+import { useState } from 'react'
 import ThemeProvider from './context/ThemeContext'
-import Hero from './components/Hero'
-import Skills from './components/Skills'
-import Engagements from './components/Engagements'
-import Projects from './components/Projects'
-import Certifications from './components/Certifications'
-import Contact from './components/Contact'
-import FloatingActionBar from './components/FloatingActionBar'
-import './App.scss'
+import Header from './components/Header'
+import Intro from './components/Intro'
+import Systems from './components/Systems'
+import StackTable from './components/StackTable'
+import Background from './components/Background'
 
-function App() {
+export default function App() {
+  const [query, setQuery] = useState('')
+
+  const goToSystems = () => document.getElementById('systems').scrollIntoView()
+  const filterBy = (tech) => { setQuery(tech); goToSystems() }
+
   return (
     <ThemeProvider>
-      <div className="ppa">
-        <main>
-          <Hero />
-          <div className="main-content">
-            <div className="left-column">
-              <Engagements />
-              {/* <Contact /> */}
-            </div>
-            <div className="right-column">
-              <Skills />
-            </div>
-          </div>
-          <Projects />
-          <Certifications />
-        </main>
-        <FloatingActionBar />
-      </div>
+      <a className="skip-link" href="#systems">Skip to systems</a>
+      <Header />
+      <main>
+        <Intro />
+        <Systems query={query} setQuery={setQuery} />
+        <StackTable onPick={filterBy} />
+        <Background />
+      </main>
     </ThemeProvider>
   )
 }
-
-export default App
-
