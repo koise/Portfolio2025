@@ -82,6 +82,22 @@ export default function ProjectModal({ project, onClose }) {
                                 className="pm-iframe"
                             />
                         </div>
+                    ) : project.video ? (
+                        <div className="pm-video-wrap">
+                            <video
+                                key={project.video}
+                                src={project.video}
+                                poster={project.image}
+                                title={`${project.title} demo`}
+                                className="pm-video"
+                                controls
+                                autoPlay
+                                muted
+                                loop
+                                playsInline
+                                preload="metadata"
+                            />
+                        </div>
                     ) : (
                         <div className="pm-mockup">
                             <div className="pm-browser">

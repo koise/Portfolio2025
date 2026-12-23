@@ -161,6 +161,15 @@
     border: none;
 }
 
+/* Self-hosted demo clip */
+.pm-video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
+}
+
 /* Mockup browser frame */
 .pm-mockup {
     width: 100%;

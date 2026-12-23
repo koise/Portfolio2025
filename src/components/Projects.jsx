@@ -76,6 +76,7 @@ function Projects() {
       description: 'Interactive learning platform for special learners.',
       technologies: ['React', 'SCSS', 'Express', 'Firebase'],
       image: project3,
+      video: '/demos/playbright.mp4',
       featured: true,
       color: '#9B59B6'
     },
@@ -250,7 +251,7 @@ function Projects() {
                       aria-label={`Open demo for ${project.title}`}
                     >
                       <span className="demo-btn-dot" />
-                      View Demo
+                      {project.video ? 'Watch Demo' : 'View Demo'}
                     </button>
                   </div>
 
