@@ -4,7 +4,7 @@ const image = (name) => images[`../assets/work/${name}.webp`]
 // To add a project: put a 1200px-wide .webp in src/assets/work and add an entry here.
 // `video` is optional and points at a file in public/demos.
 // `flow`, `reads`, `size` and `notes` are optional too; counts were taken from each repository.
-export const CATEGORIES = ['Business', 'Government', 'Apps']
+export const CATEGORIES = ['Business', 'Infrastructure', 'Government', 'Apps']
 
 export const projects = [
   {
@@ -40,6 +40,24 @@ export const projects = [
     description: 'Employee records, attendance, leave, overtime, and workforce analytics for a multi-site company.',
     tech: ['Laravel', 'React', 'MySQL'],
     video: '/demos/hr-system.mp4',
+  },
+  {
+    slug: 'server-panel',
+    short: 'Server panel',
+    flow: [['Web app', 'React'], ['API', 'Laravel, no root access'], ['Root runner', 'Bash, fixed actions'], ['VPS', 'Nginx, PHP-FPM, MySQL']],
+    reads: 'GitHub, for test results and pull requests',
+    size: { tables: 22, routes: 91, tests: 376 },
+    notes: [
+      'The web app never has root. It queues a request, and a separate runner does only a fixed list of actions.',
+      'A deploy is held if its tests failed on GitHub, a migration needs review, or files were edited on the server.',
+      'Every app is checked each minute. Two misses in a row raise an alert, so one slow answer does not.',
+      'The console runs an allowed set of commands inside the project folder, with no shell behind it.',
+    ],
+    title: 'Server Control Panel',
+    category: 'Infrastructure',
+    description: 'Deploys, monitors, and maintains a company\'s business systems on their VPS.',
+    tech: ['Laravel', 'React', 'TypeScript', 'Bash', 'Nginx', 'MySQL'],
+    video: '/demos/server-panel.mp4',
   },
   {
     slug: 'disability-data',
